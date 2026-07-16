@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Healthy Kitchen — discover nutritious recipes for every meal of the day." />
+  <title>Healthy Kitchen 🥗</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── Header ─────────────────────────────────────────────────────────── -->
+  <header>
+    <h1>🥗 <span>Healthy</span> Kitchen</h1>
+    <p class="tagline">Nutritious recipes for every meal of the day</p>
+  </header>
+
+  <!-- ── Search & Filter Controls ──────────────────────────────────────── -->
+  <div class="controls" role="search">
+    <input
+      id="search-input"
+      type="text"
+      placeholder="Search by name, ingredient, or tag…"
+      aria-label="Search recipes"
+    />
+    <select id="category-filter" aria-label="Filter by meal category">
+      <option value="">All Categories</option>
+      <option value="breakfast">🌅 Breakfast</option>
+      <option value="lunch">🥗 Lunch</option>
+      <option value="dinner">🍽️ Dinner</option>
+      <option value="snack">🍎 Snack</option>
+    </select>
+  </div>
+
+  <!-- ── Main Content ───────────────────────────────────────────────────── -->
+  <main>
+    <p id="results-summary" aria-live="polite"></p>
+
+    <div id="recipe-grid" role="list" aria-label="Recipe list"></div>
+
+    <div id="no-results" aria-live="polite">
+      <p>😔 No recipes found. Try a different search or category.</p>
+    </div>
+  </main>
+
+  <!-- ── Recipe Detail Modal ────────────────────────────────────────────── -->
+  <div
+    id="modal-overlay"
+    class="modal-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div id="modal-content" class="modal"></div>
+  </div>
+
+  <!-- ── Footer ─────────────────────────────────────────────────────────── -->
+  <footer>
+    <p>Made with ❤️ and fresh ingredients · Healthy Kitchen &copy; 2025</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
