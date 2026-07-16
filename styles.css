@@ -1,0 +1,375 @@
+/* ── Reset & Base ────────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --green-dark:   #2d6a4f;
+  --green-mid:    #40916c;
+  --green-light:  #74c69d;
+  --green-pale:   #d8f3dc;
+  --accent:       #f4a261;
+  --text-dark:    #1b1b2f;
+  --text-mid:     #4a4a6a;
+  --bg:           #f9fafb;
+  --card-bg:      #ffffff;
+  --border:       #e0e0e0;
+  --radius:       12px;
+  --shadow:       0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* ── Header ──────────────────────────────────────────────────────────────── */
+header {
+  background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-mid) 100%);
+  color: #fff;
+  padding: 2rem 1.5rem 2.5rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+header h1 span {
+  color: var(--green-pale);
+}
+
+header p.tagline {
+  margin-top: 0.4rem;
+  font-size: 1rem;
+  opacity: 0.88;
+}
+
+/* ── Controls ────────────────────────────────────────────────────────────── */
+.controls {
+  max-width: 900px;
+  margin: -1.4rem auto 0;
+  padding: 0 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  position: relative;
+  z-index: 10;
+}
+
+.controls input[type="text"] {
+  flex: 1 1 220px;
+  padding: 0.75rem 1rem;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.controls input[type="text"]:focus {
+  border-color: var(--green-mid);
+}
+
+.controls select {
+  flex: 0 0 auto;
+  padding: 0.75rem 1rem;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.controls select:focus {
+  border-color: var(--green-mid);
+}
+
+/* ── Main & Grid ─────────────────────────────────────────────────────────── */
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+#results-summary {
+  font-size: 0.9rem;
+  color: var(--text-mid);
+  margin-bottom: 1rem;
+}
+
+#recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ── Recipe Card ─────────────────────────────────────────────────────────── */
+.recipe-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.recipe-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.13);
+}
+
+.card-header {
+  background: linear-gradient(135deg, var(--green-mid), var(--green-dark));
+  color: #fff;
+  padding: 1.1rem 1.2rem 0.8rem;
+}
+
+.card-header h2 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.card-meta {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  font-size: 0.82rem;
+  opacity: 0.9;
+}
+
+.card-meta span::before {
+  margin-right: 0.25rem;
+}
+
+.card-body {
+  padding: 0.9rem 1.2rem;
+  flex: 1;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.8rem;
+}
+
+.tag {
+  background: var(--green-pale);
+  color: var(--green-dark);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 20px;
+  text-transform: capitalize;
+}
+
+.nutrition-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: var(--text-mid);
+  border-top: 1px solid var(--border);
+  padding-top: 0.7rem;
+  margin-top: 0.7rem;
+}
+
+.nutrition-row span {
+  text-align: center;
+}
+
+.nutrition-row span strong {
+  display: block;
+  color: var(--text-dark);
+  font-size: 0.88rem;
+}
+
+.card-footer {
+  padding: 0.7rem 1.2rem;
+  border-top: 1px solid var(--border);
+}
+
+.btn-details {
+  width: 100%;
+  padding: 0.55rem;
+  background: var(--green-mid);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.btn-details:hover {
+  background: var(--green-dark);
+}
+
+/* ── Modal ───────────────────────────────────────────────────────────────── */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 100;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modal-overlay.open {
+  display: flex;
+}
+
+.modal {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  max-width: 620px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.22);
+  animation: slideUp 0.25s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(24px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+.modal-title {
+  background: linear-gradient(135deg, var(--green-mid), var(--green-dark));
+  color: #fff;
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.modal-title h2 {
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 0 0 1rem;
+  flex-shrink: 0;
+}
+
+.modal-body {
+  padding: 1.3rem 1.5rem;
+}
+
+.modal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: var(--text-mid);
+  margin-bottom: 1.2rem;
+}
+
+.modal-section h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  margin-bottom: 0.55rem;
+  border-left: 3px solid var(--green-light);
+  padding-left: 0.6rem;
+}
+
+.modal-section ul,
+.modal-section ol {
+  padding-left: 1.2rem;
+  color: var(--text-mid);
+  font-size: 0.92rem;
+}
+
+.modal-section li {
+  margin-bottom: 0.35rem;
+}
+
+.modal-section + .modal-section {
+  margin-top: 1.2rem;
+}
+
+.modal-nutrition {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6rem;
+  margin-top: 0.6rem;
+}
+
+.nut-box {
+  background: var(--green-pale);
+  border-radius: 8px;
+  padding: 0.6rem 0.4rem;
+  text-align: center;
+}
+
+.nut-box strong {
+  display: block;
+  font-size: 1.1rem;
+  color: var(--green-dark);
+}
+
+.nut-box span {
+  font-size: 0.73rem;
+  color: var(--text-mid);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+/* ── Empty State ─────────────────────────────────────────────────────────── */
+#no-results {
+  text-align: center;
+  color: var(--text-mid);
+  padding: 3rem 1rem;
+  display: none;
+}
+
+#no-results p {
+  font-size: 1.1rem;
+}
+
+/* ── Footer ──────────────────────────────────────────────────────────────── */
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.85rem;
+  color: var(--text-mid);
+  border-top: 1px solid var(--border);
+  margin-top: 3rem;
+}
+
+/* ── Responsive ──────────────────────────────────────────────────────────── */
+@media (max-width: 520px) {
+  .controls {
+    flex-direction: column;
+  }
+
+  .modal-nutrition {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

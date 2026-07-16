@@ -1,0 +1,190 @@
+[
+  {
+    "id": 1,
+    "name": "Avocado & Egg Breakfast Bowl",
+    "category": "breakfast",
+    "calories": 320,
+    "prepTime": 10,
+    "servings": 1,
+    "tags": ["high-protein", "gluten-free", "vegetarian"],
+    "ingredients": [
+      "1 ripe avocado, halved and pitted",
+      "2 large eggs",
+      "1/4 cup cherry tomatoes, halved",
+      "1 tbsp fresh lemon juice",
+      "Salt and pepper to taste",
+      "Fresh cilantro for garnish"
+    ],
+    "instructions": [
+      "Scoop out a little extra avocado to make room for the egg.",
+      "Place avocado halves in a baking dish. Crack one egg into each half.",
+      "Bake at 220°C (425°F) for 12–15 minutes until the egg whites are set.",
+      "Top with cherry tomatoes, a drizzle of lemon juice, salt, pepper, and cilantro."
+    ],
+    "nutrition": {
+      "protein": "14g",
+      "carbs": "12g",
+      "fat": "26g",
+      "fiber": "7g"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Quinoa & Roasted Vegetable Salad",
+    "category": "lunch",
+    "calories": 410,
+    "prepTime": 25,
+    "servings": 2,
+    "tags": ["vegan", "gluten-free", "high-fiber"],
+    "ingredients": [
+      "1 cup quinoa, rinsed",
+      "1 red bell pepper, diced",
+      "1 zucchini, diced",
+      "1 cup cherry tomatoes",
+      "1/4 red onion, sliced",
+      "2 tbsp olive oil",
+      "2 tbsp lemon juice",
+      "1 tsp cumin",
+      "Salt and pepper to taste",
+      "Fresh parsley for garnish"
+    ],
+    "instructions": [
+      "Cook quinoa according to package instructions and let cool.",
+      "Toss vegetables with olive oil, cumin, salt, and pepper. Roast at 200°C (400°F) for 20 minutes.",
+      "Combine quinoa and roasted vegetables in a large bowl.",
+      "Drizzle with lemon juice and garnish with fresh parsley. Serve warm or cold."
+    ],
+    "nutrition": {
+      "protein": "12g",
+      "carbs": "52g",
+      "fat": "14g",
+      "fiber": "8g"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Baked Lemon Herb Salmon",
+    "category": "dinner",
+    "calories": 380,
+    "prepTime": 20,
+    "servings": 2,
+    "tags": ["high-protein", "gluten-free", "omega-3"],
+    "ingredients": [
+      "2 salmon fillets (150g each)",
+      "2 tbsp olive oil",
+      "2 cloves garlic, minced",
+      "1 lemon, sliced",
+      "1 tsp dried dill",
+      "1 tsp dried thyme",
+      "Salt and pepper to taste",
+      "Fresh dill for garnish"
+    ],
+    "instructions": [
+      "Preheat oven to 200°C (400°F). Line a baking sheet with parchment paper.",
+      "Mix olive oil, garlic, dill, thyme, salt and pepper. Brush over salmon fillets.",
+      "Place lemon slices on top of each fillet.",
+      "Bake for 12–15 minutes until the salmon flakes easily with a fork.",
+      "Garnish with fresh dill and serve with steamed vegetables."
+    ],
+    "nutrition": {
+      "protein": "34g",
+      "carbs": "2g",
+      "fat": "22g",
+      "fiber": "0g"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Green Detox Smoothie",
+    "category": "snack",
+    "calories": 180,
+    "prepTime": 5,
+    "servings": 1,
+    "tags": ["vegan", "gluten-free", "low-calorie"],
+    "ingredients": [
+      "1 cup fresh spinach",
+      "1/2 cucumber, chopped",
+      "1 green apple, cored and chopped",
+      "1/2 lemon, juiced",
+      "1 tsp fresh ginger, grated",
+      "1 cup cold water or coconut water",
+      "Ice cubes"
+    ],
+    "instructions": [
+      "Add all ingredients to a blender.",
+      "Blend on high speed until smooth.",
+      "Taste and adjust sweetness or acidity as desired.",
+      "Pour over ice and serve immediately."
+    ],
+    "nutrition": {
+      "protein": "3g",
+      "carbs": "38g",
+      "fat": "1g",
+      "fiber": "6g"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Chickpea & Spinach Curry",
+    "category": "dinner",
+    "calories": 360,
+    "prepTime": 30,
+    "servings": 3,
+    "tags": ["vegan", "high-fiber", "gluten-free"],
+    "ingredients": [
+      "2 cans (400g each) chickpeas, drained and rinsed",
+      "200g fresh spinach",
+      "1 can (400g) diced tomatoes",
+      "1 large onion, diced",
+      "3 cloves garlic, minced",
+      "1 tsp fresh ginger, grated",
+      "2 tsp garam masala",
+      "1 tsp turmeric",
+      "1 tsp cumin",
+      "2 tbsp olive oil",
+      "Salt to taste",
+      "Fresh coriander for garnish"
+    ],
+    "instructions": [
+      "Heat olive oil in a large pan over medium heat. Sauté onion until soft, about 5 minutes.",
+      "Add garlic and ginger, cook for 1 minute. Stir in all spices and cook for another minute.",
+      "Add diced tomatoes and chickpeas. Simmer for 15 minutes, stirring occasionally.",
+      "Stir in spinach and cook until wilted, about 2 minutes.",
+      "Garnish with fresh coriander. Serve with brown rice or whole wheat bread."
+    ],
+    "nutrition": {
+      "protein": "16g",
+      "carbs": "48g",
+      "fat": "10g",
+      "fiber": "14g"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Greek Yogurt Parfait",
+    "category": "breakfast",
+    "calories": 290,
+    "prepTime": 5,
+    "servings": 1,
+    "tags": ["vegetarian", "high-protein", "low-fat"],
+    "ingredients": [
+      "200g plain Greek yogurt",
+      "1/4 cup granola",
+      "1/2 cup mixed berries (blueberries, strawberries, raspberries)",
+      "1 tbsp honey",
+      "1 tsp chia seeds"
+    ],
+    "instructions": [
+      "Spoon half the Greek yogurt into a glass or bowl.",
+      "Layer with half the granola and half the berries.",
+      "Add the remaining yogurt, then top with the remaining granola and berries.",
+      "Drizzle with honey and sprinkle chia seeds on top."
+    ],
+    "nutrition": {
+      "protein": "20g",
+      "carbs": "38g",
+      "fat": "6g",
+      "fiber": "4g"
+    }
+  }
+]
